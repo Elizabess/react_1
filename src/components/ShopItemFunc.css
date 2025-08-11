@@ -1,0 +1,39 @@
+.main-content {
+    border: 1px dashed #ccc;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+h1, h2, h3 {
+    margin: 10px 0;
+}
+
+.description {
+    margin: 15px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.highlight-window {
+    height: 200px;
+    background-color: #f0f0f0;
+    margin: 15px 0;
+}
+
+.divider {
+    height: 1px;
+    background-color: #eee;
+    margin: 20px 0;
+}
+
+.purchase-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+}
